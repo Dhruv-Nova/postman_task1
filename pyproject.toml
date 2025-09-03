@@ -1,0 +1,20 @@
+[project]
+name = "hostel-complaint-portal"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "celery>=5.5.3",
+    "dj-rest-auth>=7.0.1",
+    "django>=5.2.5",
+    "django-allauth>=65.11.1",
+    "django-environ>=0.12.0",
+    "django-ratelimit>=4.1.0",
+    "djangorestframework>=3.16.1",
+    "djoser>=2.3.3",
+    "drf-nested-routers>=0.94.2",
+    "drf-social-oauth2>=3.1.0",
+    "ratelimit>=2.2.1",
+    "redis>=6.4.0",
+]
